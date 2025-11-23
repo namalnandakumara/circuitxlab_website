@@ -18,7 +18,7 @@ function NavBar() {
         <span className="self-center whitespace-nowrap text-4xl font-semibold dark:text-white">CircuitXlab</span>
       </NavbarBrand>
       <div className="flex md:order-1">
-        <Button>Contact</Button>
+        <Button>Contacts</Button>
         <NavbarToggle />
       </div>
       <NavbarCollapse className=" ">
